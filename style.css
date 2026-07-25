@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #0e051a 0%, #17072b 40%, #0d0e36 100%);
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 0 10px;
+}
+
+.header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.see-all {
+    color: #a4a4a4;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.see-all:hover {
+    color: #ffffff;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+@media (max-width: 1024px) {
+    .grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+    .grid { grid-template-columns: 1fr; }
+}
+
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.image-container {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 20px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 16px;
+}
+
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 0 4px;
+}
+
+.title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 65%;
+}
+
+.likes-container {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.likes-count {
+    font-size: 12px;
+    color: #a4a4a4;
+    font-weight: 500;
+}
+
+
+.heart-icon {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: #a4a4a4;
+    stroke-width: 2;
+    cursor: pointer;
+    transition: stroke 0.2s, fill 0.2s;
+}
+
+.heart-icon:hover, 
+.heart-icon.active {
+    stroke: #ff4a75;
+    fill: #ff4a75;
+}
+
+.bid-btn {
+    background: transparent;
+    border: 1.5px solid #8e44ad;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 12px 0;
+    border-radius: 50px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bid-btn:hover {
+    background: #8e44ad;
+    box-shadow: 0 0 15px rgba(142, 68, 173, 0.4);
+}
+
+
+.style-img-1 { background-image: url(/img/monocular.jpg); }
+.style-img-2 { background-image: url(/img/horns\ mask.webp); }
+.style-img-3 { background-image: url(/img/Mask3.jpg); }
+.style-img-4 { background-image: url(/img/skull\ wire.jpg); }
+.style-img-5 { background-image: url(/img/spiderman.jpg); }
+.style-img-6 { background-image: url(/img/deadpool.jpg); }
+.style-img-7 { background-image: url(/img/skull.png); }
+.style-img-8 { background-image: url(/img/spinal.jpg); }
